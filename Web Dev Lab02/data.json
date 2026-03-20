@@ -1,0 +1,30 @@
+{
+    "submission_1": {
+        "Album": "Speak Now",
+        "Hours": {
+            "Monday": 12,
+            "Tuesday": 5,
+            "Wednesday": 16,
+            "Thursday": 8,
+            "Friday": 11,
+            "Saturday": 5,
+            "Sunday": 8
+        },
+        "Total Hours": 65,
+        "Average": 9.29
+    },
+    "submission_2": {
+        "Album": "Red",
+        "Hours": {
+            "Monday": 11,
+            "Tuesday": 18,
+            "Wednesday": 6,
+            "Thursday": 5,
+            "Friday": 2,
+            "Saturday": 9,
+            "Sunday": 0
+        },
+        "Total Hours": 51,
+        "Average": 7.29
+    }
+}
